@@ -1,0 +1,19 @@
+<UserControl x:Class="WPF_TutorSearch.Controls.LikeDislikeControl"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             x:Name="Root">
+    <StackPanel Orientation="Horizontal" DataContext="{Binding ElementName=Root}" VerticalAlignment="Center">
+        <Button Content="👍" Width="37" Height="33"
+                Command="{Binding LikeCommand}"
+                CommandParameter="{Binding CommandParameter}"
+                Background="{DynamicResource AccentGreen}" BorderThickness="0"/>
+        <TextBlock Text="{Binding Likes}" Margin="5,0,10,0"
+                   Foreground="{DynamicResource TextPrimary}" FontWeight="Bold" VerticalAlignment="Center"/>
+        <Button Content="👎" Width="35" Height="33"
+                Command="{Binding DislikeCommand}"
+                CommandParameter="{Binding CommandParameter}"
+                Background="{DynamicResource AccentRed}" BorderThickness="0"/>
+        <TextBlock Text="{Binding Dislikes}" Margin="5,0,5,0"
+                   Foreground="{DynamicResource TextPrimary}" FontWeight="Bold" VerticalAlignment="Center"/>
+    </StackPanel>
+</UserControl>

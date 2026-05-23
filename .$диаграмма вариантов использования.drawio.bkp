@@ -1,0 +1,253 @@
+<mxfile host="Electron" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) draw.io/29.0.3 Chrome/140.0.7339.249 Electron/38.7.0 Safari/537.36" version="29.0.3">
+  <diagram name="Use Case Diagram" id="uc">
+    <mxGraphModel dx="2569" dy="1904" grid="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="0" pageScale="1" pageWidth="1900" pageHeight="1900" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="boundary" value="" style="rounded=0;fillColor=none;strokeColor=#000000;strokeWidth=2;" parent="1" vertex="1">
+          <mxGeometry x="30" y="30" width="1840" height="1840" as="geometry" />
+        </mxCell>
+        <mxCell id="client" value="Клиент" style="shape=mxgraph.flowchart.actor;fillColor=#000000;strokeColor=#000000;fontStyle=1;fontSize=13;verticalLabelPosition=bottom;verticalAlign=top;" parent="1" vertex="1">
+          <mxGeometry x="175" y="1580" width="50" height="70" as="geometry" />
+        </mxCell>
+        <mxCell id="admin" value="Администратор" style="shape=mxgraph.flowchart.actor;fillColor=#000000;strokeColor=#000000;fontStyle=1;fontSize=13;verticalLabelPosition=bottom;verticalAlign=top;" parent="1" vertex="1">
+          <mxGeometry x="1675" y="1580" width="50" height="70" as="geometry" />
+        </mxCell>
+        <mxCell id="tutor" value="Репетитор" style="shape=mxgraph.flowchart.actor;fillColor=#000000;strokeColor=#000000;fontStyle=1;fontSize=13;verticalLabelPosition=bottom;verticalAlign=top;" parent="1" vertex="1">
+          <mxGeometry x="925" y="100" width="50" height="70" as="geometry" />
+        </mxCell>
+        <mxCell id="g1" value="авторизоваться" style="ellipse;whiteSpace=wrap;html=1;fontSize=11;" parent="1" vertex="1">
+          <mxGeometry x="750" y="900" width="175" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="g2" value="переключить язык" style="ellipse;whiteSpace=wrap;html=1;fontSize=11;" parent="1" vertex="1">
+          <mxGeometry x="750" y="970" width="175" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="g3" value="переключить тему" style="ellipse;whiteSpace=wrap;html=1;fontSize=11;" parent="1" vertex="1">
+          <mxGeometry x="750" y="1040" width="175" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="wW_82VFddfBm3_5Cf919-1" style="edgeStyle=none;html=1;" parent="1" source="client" target="g1" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="wW_82VFddfBm3_5Cf919-2" style="edgeStyle=none;html=1;" parent="1" source="client" target="g2" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="wW_82VFddfBm3_5Cf919-3" style="edgeStyle=none;html=1;" parent="1" source="client" target="g3" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="wW_82VFddfBm3_5Cf919-4" style="edgeStyle=none;html=1;" parent="1" source="admin" target="g1" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="wW_82VFddfBm3_5Cf919-5" style="edgeStyle=none;html=1;" parent="1" source="admin" target="g2" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="wW_82VFddfBm3_5Cf919-6" style="edgeStyle=none;html=1;" parent="1" source="admin" target="g3" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="wW_82VFddfBm3_5Cf919-7" style="edgeStyle=none;html=1;" parent="1" source="tutor" target="g1" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="wW_82VFddfBm3_5Cf919-8" style="edgeStyle=none;html=1;" parent="1" source="tutor" target="g2" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="wW_82VFddfBm3_5Cf919-9" style="edgeStyle=none;html=1;" parent="1" source="tutor" target="g3" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ca1" value="просматривать список репетиторов" style="ellipse;whiteSpace=wrap;html=1;fontSize=11;" parent="1" vertex="1">
+          <mxGeometry x="800" y="1450" width="220" height="55" as="geometry" />
+        </mxCell>
+        <mxCell id="wW_82VFddfBm3_5Cf919-10" style="edgeStyle=none;html=1;" parent="1" source="client" target="ca1" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="wW_82VFddfBm3_5Cf919-11" style="edgeStyle=none;html=1;" parent="1" source="admin" target="ca1" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="c1" value="зарегистрироваться" style="ellipse;whiteSpace=wrap;html=1;fontSize=11;" parent="1" vertex="1">
+          <mxGeometry x="50" y="560" width="190" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="c2" value="искать репетиторов" style="ellipse;whiteSpace=wrap;html=1;fontSize=11;" parent="1" vertex="1">
+          <mxGeometry x="50" y="630" width="175" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="c3" value="фильтровать по предмету и цене" style="ellipse;whiteSpace=wrap;html=1;fontSize=11;" parent="1" vertex="1">
+          <mxGeometry x="50" y="700" width="190" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="c4" value="сортировать репетиторов" style="ellipse;whiteSpace=wrap;html=1;fontSize=11;" parent="1" vertex="1">
+          <mxGeometry x="50" y="770" width="175" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="c5" value="добавить в избранное" style="ellipse;whiteSpace=wrap;html=1;fontSize=11;" parent="1" vertex="1">
+          <mxGeometry x="50" y="840" width="175" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="c6" value="смотреть отзывы репетитора" style="ellipse;whiteSpace=wrap;html=1;fontSize=11;" parent="1" vertex="1">
+          <mxGeometry x="50" y="910" width="185" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="c7" value="оставить отзыв" style="ellipse;whiteSpace=wrap;html=1;fontSize=11;" parent="1" vertex="1">
+          <mxGeometry x="50" y="980" width="160" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="c8" value="удалить свой отзыв" style="ellipse;whiteSpace=wrap;html=1;fontSize=11;" parent="1" vertex="1">
+          <mxGeometry x="50" y="1050" width="165" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="c9" value="лайк / дизлайк чужих отзывов" style="ellipse;whiteSpace=wrap;html=1;fontSize=11;" parent="1" vertex="1">
+          <mxGeometry x="50" y="1120" width="190" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="c10" value="записаться к репетитору" style="ellipse;whiteSpace=wrap;html=1;fontSize=11;" parent="1" vertex="1">
+          <mxGeometry x="50" y="1190" width="175" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="c11" value="оплатить занятие с баланса" style="ellipse;whiteSpace=wrap;html=1;fontSize=11;" parent="1" vertex="1">
+          <mxGeometry x="50" y="1260" width="185" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="c12" value="редактировать профиль" style="ellipse;whiteSpace=wrap;html=1;fontSize=11;" parent="1" vertex="1">
+          <mxGeometry x="50" y="1330" width="170" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="c13" value="просматривать свои записи" style="ellipse;whiteSpace=wrap;html=1;fontSize=11;" parent="1" vertex="1">
+          <mxGeometry x="50" y="1400" width="180" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="c14" value="пополнить баланс" style="ellipse;whiteSpace=wrap;html=1;fontSize=11;" parent="1" vertex="1">
+          <mxGeometry x="50" y="1470" width="165" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="wW_82VFddfBm3_5Cf919-12" style="edgeStyle=none;html=1;" parent="1" source="client" target="c1" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="wW_82VFddfBm3_5Cf919-13" style="edgeStyle=none;html=1;" parent="1" source="client" target="c2" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="wW_82VFddfBm3_5Cf919-14" style="edgeStyle=none;html=1;" parent="1" source="client" target="c3" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="wW_82VFddfBm3_5Cf919-15" style="edgeStyle=none;html=1;" parent="1" source="client" target="c4" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="wW_82VFddfBm3_5Cf919-16" style="edgeStyle=none;html=1;" parent="1" source="client" target="c5" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="wW_82VFddfBm3_5Cf919-17" style="edgeStyle=none;html=1;" parent="1" source="client" target="c6" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="wW_82VFddfBm3_5Cf919-18" style="edgeStyle=none;html=1;" parent="1" source="client" target="c7" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="wW_82VFddfBm3_5Cf919-19" style="edgeStyle=none;html=1;" parent="1" source="client" target="c8" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="wW_82VFddfBm3_5Cf919-20" style="edgeStyle=none;html=1;" parent="1" source="client" target="c9" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="wW_82VFddfBm3_5Cf919-21" style="edgeStyle=none;html=1;" parent="1" source="client" target="c10" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="wW_82VFddfBm3_5Cf919-22" style="edgeStyle=none;html=1;" parent="1" source="client" target="c11" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="wW_82VFddfBm3_5Cf919-23" style="edgeStyle=none;html=1;" parent="1" source="client" target="c12" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="wW_82VFddfBm3_5Cf919-24" style="edgeStyle=none;html=1;" parent="1" source="client" target="c13" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="wW_82VFddfBm3_5Cf919-25" style="edgeStyle=none;html=1;" parent="1" source="client" target="c14" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="a1" value="войти по паролю" style="ellipse;whiteSpace=wrap;html=1;fontSize=11;" parent="1" vertex="1">
+          <mxGeometry x="1660" y="560" width="170" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="a2" value="модерировать анкеты репетиторов" style="ellipse;whiteSpace=wrap;html=1;fontSize=11;" parent="1" vertex="1">
+          <mxGeometry x="1660" y="630" width="200" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="a3" value="просматривать документы репетитора" style="ellipse;whiteSpace=wrap;html=1;fontSize=11;" parent="1" vertex="1">
+          <mxGeometry x="1660" y="700" width="205" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="a4" value="удалить репетитора" style="ellipse;whiteSpace=wrap;html=1;fontSize=11;" parent="1" vertex="1">
+          <mxGeometry x="1660" y="770" width="165" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="a5" value="удалять отзывы пользователей" style="ellipse;whiteSpace=wrap;html=1;fontSize=11;" parent="1" vertex="1">
+          <mxGeometry x="1660" y="840" width="190" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="a6" value="банить клиента" style="ellipse;whiteSpace=wrap;html=1;fontSize=11;" parent="1" vertex="1">
+          <mxGeometry x="1660" y="910" width="155" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="a7" value="работать с панелью БД" style="ellipse;whiteSpace=wrap;html=1;fontSize=11;" parent="1" vertex="1">
+          <mxGeometry x="1660" y="980" width="175" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="a8" value="запускать хранимые процедуры" style="ellipse;whiteSpace=wrap;html=1;fontSize=11;" parent="1" vertex="1">
+          <mxGeometry x="1660" y="1050" width="195" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="a9" value="сохранять таблицы через транзакцию" style="ellipse;whiteSpace=wrap;html=1;fontSize=11;" parent="1" vertex="1">
+          <mxGeometry x="1660" y="1120" width="210" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="wW_82VFddfBm3_5Cf919-26" style="edgeStyle=none;html=1;" parent="1" source="admin" target="a1" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="wW_82VFddfBm3_5Cf919-27" style="edgeStyle=none;html=1;" parent="1" source="admin" target="a2" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="wW_82VFddfBm3_5Cf919-28" style="edgeStyle=none;html=1;" parent="1" source="admin" target="a3" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="wW_82VFddfBm3_5Cf919-29" style="edgeStyle=none;html=1;" parent="1" source="admin" target="a4" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="wW_82VFddfBm3_5Cf919-30" style="edgeStyle=none;html=1;" parent="1" source="admin" target="a5" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="wW_82VFddfBm3_5Cf919-31" style="edgeStyle=none;html=1;" parent="1" source="admin" target="a6" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="wW_82VFddfBm3_5Cf919-32" style="edgeStyle=none;html=1;" parent="1" source="admin" target="a7" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="wW_82VFddfBm3_5Cf919-33" style="edgeStyle=none;html=1;" parent="1" source="admin" target="a8" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="wW_82VFddfBm3_5Cf919-34" style="edgeStyle=none;html=1;" parent="1" source="admin" target="a9" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="t1" value="зарегистрироваться" style="ellipse;whiteSpace=wrap;html=1;fontSize=11;" parent="1" vertex="1">
+          <mxGeometry x="390" y="50" width="175" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="t2" value="создать анкету репетитора" style="ellipse;whiteSpace=wrap;html=1;fontSize=11;" parent="1" vertex="1">
+          <mxGeometry x="390" y="120" width="190" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="t3" value="редактировать анкету" style="ellipse;whiteSpace=wrap;html=1;fontSize=11;" parent="1" vertex="1">
+          <mxGeometry x="390" y="190" width="170" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="t4" value="включить / выключить статус онлайн" style="ellipse;whiteSpace=wrap;html=1;fontSize=11;" parent="1" vertex="1">
+          <mxGeometry x="390" y="260" width="210" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="t5" value="управлять расписанием" style="ellipse;whiteSpace=wrap;html=1;fontSize=11;" parent="1" vertex="1">
+          <mxGeometry x="1310" y="50" width="185" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="t6" value="смотреть записи учеников" style="ellipse;whiteSpace=wrap;html=1;fontSize=11;" parent="1" vertex="1">
+          <mxGeometry x="1310" y="120" width="185" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="t7" value="просматривать статистику занятий" style="ellipse;whiteSpace=wrap;html=1;fontSize=11;" parent="1" vertex="1">
+          <mxGeometry x="1310" y="190" width="205" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="t8" value="вывести выплату за занятия" style="ellipse;whiteSpace=wrap;html=1;fontSize=11;" parent="1" vertex="1">
+          <mxGeometry x="1310" y="260" width="185" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="wW_82VFddfBm3_5Cf919-35" style="edgeStyle=none;html=1;" parent="1" source="tutor" target="t1" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="wW_82VFddfBm3_5Cf919-36" style="edgeStyle=none;html=1;" parent="1" source="tutor" target="t2" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="wW_82VFddfBm3_5Cf919-37" style="edgeStyle=none;html=1;" parent="1" source="tutor" target="t3" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="wW_82VFddfBm3_5Cf919-38" style="edgeStyle=none;html=1;" parent="1" source="tutor" target="t4" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="wW_82VFddfBm3_5Cf919-39" style="edgeStyle=none;html=1;" parent="1" source="tutor" target="t5" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="wW_82VFddfBm3_5Cf919-40" style="edgeStyle=none;html=1;" parent="1" source="tutor" target="t6" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="wW_82VFddfBm3_5Cf919-41" style="edgeStyle=none;html=1;" parent="1" source="tutor" target="t7" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="wW_82VFddfBm3_5Cf919-42" style="edgeStyle=none;html=1;" parent="1" source="tutor" target="t8" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

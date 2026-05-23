@@ -1,0 +1,33 @@
+<UserControl x:Class="WPF_TutorSearch.Controls.NumericUpDown"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:local="clr-namespace:WPF_TutorSearch.Controls"
+             Height="30">
+    <Border Background="{DynamicResource AccentBg}" CornerRadius="5" ClipToBounds="True">
+        <Grid>
+            <Grid.ColumnDefinitions>
+                <ColumnDefinition Width="*" />
+                <ColumnDefinition Width="20" />
+            </Grid.ColumnDefinitions>
+            
+            <TextBox x:Name="PART_TextBox" Grid.Column="0" 
+                     Text="{Binding Value, RelativeSource={RelativeSource AncestorType=UserControl}, UpdateSourceTrigger=PropertyChanged}"
+                     Background="Transparent" BorderThickness="0" 
+                     Foreground="{DynamicResource TextPrimary}" 
+                     VerticalAlignment="Center" Padding="5,0"/>
+            
+            <Grid Grid.Column="1" Background="#20FFFFFF">
+                <Grid.RowDefinitions>
+                    <RowDefinition Height="*"/>
+                    <RowDefinition Height="*"/>
+                </Grid.RowDefinitions>
+                <RepeatButton Grid.Row="0" Content="▲" FontSize="6" 
+                              Background="Transparent" BorderThickness="0" Foreground="{DynamicResource TextPrimary}"
+                              Command="{x:Static local:NumericUpDown.StepUpCommand}"/>
+                <RepeatButton Grid.Row="1" Content="▼" FontSize="6" 
+                              Background="Transparent" BorderThickness="0" Foreground="{DynamicResource TextPrimary}"
+                              Command="{x:Static local:NumericUpDown.StepDownCommand}"/>
+            </Grid>
+        </Grid>
+    </Border>
+</UserControl>

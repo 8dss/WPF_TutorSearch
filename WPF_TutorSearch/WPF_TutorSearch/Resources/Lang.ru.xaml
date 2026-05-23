@@ -1,0 +1,236 @@
+<ResourceDictionary xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+                    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+                    xmlns:s="clr-namespace:System;assembly=mscorlib">
+    <s:String x:Key="Search">Поиск</s:String>
+    <s:String x:Key="AddButton">+ Добавить</s:String>
+    <s:String x:Key="DeleteButton">🗑 Удалить</s:String>
+    <s:String x:Key="EditButton">✏ Редактировать</s:String>
+    <s:String x:Key="Details">Подробнее</s:String>
+    <s:String x:Key="PriceFrom">💰 от</s:String>
+    <s:String x:Key="PriceTo">до</s:String>
+    <s:String x:Key="ShowAllTutors">Показать всех</s:String>
+    <s:String x:Key="Found">Найдено:</s:String>
+    <s:String x:Key="Tutors">репетиторов</s:String>
+    <s:String x:Key="About">О репетиторе:</s:String>
+    <s:String x:Key="LangButton">EN</s:String>
+
+    <s:String x:Key="All">Все</s:String>
+    <s:String x:Key="Math">Математика</s:String>
+    <s:String x:Key="English">Английский</s:String>
+    <s:String x:Key="Physics">Физика</s:String>
+    <s:String x:Key="Chemistry">Химия</s:String>
+    <s:String x:Key="Russian">Русский язык</s:String>
+    <s:String x:Key="German">Немецкий</s:String>
+
+    <s:String x:Key="AddTitle">Новый репетитор</s:String>
+    <s:String x:Key="ShortName">Краткое имя:</s:String>
+    <s:String x:Key="LessonsCount">Количество уроков:</s:String>
+    <s:String x:Key="FullName">Полное имя:</s:String>
+    <s:String x:Key="Description">Описание:</s:String>
+    <s:String x:Key="Subjects">Предметы:</s:String>
+    <s:String x:Key="Price">Цена за час (BYN):</s:String>
+    <s:String x:Key="City">Город:</s:String>
+    <s:String x:Key="Experience">Опыт (лет):</s:String>
+    <s:String x:Key="Rating">Рейтинг (0-5):</s:String>
+    <s:String x:Key="Online">Онлайн</s:String>
+    <s:String x:Key="Offline">Офлайн</s:String>
+    <s:String x:Key="Photo">Фото:</s:String>
+    <s:String x:Key="SaveButton">Сохранить</s:String>
+    <s:String x:Key="EnrollButton">Записаться</s:String>
+    <s:String x:Key="CancelButton">← Назад</s:String>
+
+    <s:String x:Key="EditTitle">Редактировать репетитора</s:String>
+    
+    
+    <s:String x:Key="LoginTitle">Поиск репетиторов</s:String>
+    <s:String x:Key="ChooseRole">Выберите роль для входа</s:String>
+    <s:String x:Key="ClientBtn">Войти как клиент</s:String>
+    <s:String x:Key="TutorBtn">Войти как репетитор</s:String>
+    <s:String x:Key="AdminPassword">Пароль администратора:</s:String>
+    <s:String x:Key="AdminBtn">Войти как администратор</s:String>
+    <s:String x:Key="Or">или</s:String>
+    <s:String x:Key="TutorAuthTitle">Вход репетитора</s:String>
+    <s:String x:Key="TutorLoginBtn">Войти</s:String>
+    <s:String x:Key="TutorRegisterBtn">Регистрация</s:String>
+    <s:String x:Key="PasswordLabel">Пароль:</s:String>
+    <s:String x:Key="DocumentsLabel">Документы специалиста:</s:String>
+    <s:String x:Key="ApproveButton">✅ Одобрить анкету</s:String>
+    <s:String x:Key="RejectButton">❌ Отклонить анкету</s:String>
+    <s:String x:Key="ScheduleButton">🗓 Расписание</s:String>
+    <s:String x:Key="TutorStudentsButton">👥 Записанные ученики</s:String>
+    <s:String x:Key="ModerationButton">🛡 Модерация</s:String>
+    <s:String x:Key="ModerationHint">Эта анкета ожидает решение в окне модерации</s:String>
+    <s:String x:Key="FavoriteButton">⭐ В избранное</s:String>
+
+    <s:String x:Key="ProfileTitle">Личный кабинет</s:String>
+    <s:String x:Key="ProfileName">Имя:</s:String>
+    <s:String x:Key="ProfileEmail">Email:</s:String>
+    <s:String x:Key="ProfileLanguage">Язык интерфейса:</s:String>
+    <s:String x:Key="ProfileTheme">Тема оформления:</s:String>
+    <s:String x:Key="ReviewsTitle">Отзывы</s:String>
+    <s:String x:Key="ReviewsButton">Отзывы</s:String>
+
+    <s:String x:Key="AppName">TutorSearch</s:String>
+    <s:String x:Key="MainWindowTitle">Поиск репетиторов</s:String>
+    <s:String x:Key="SortLabel">Сортировка:</s:String>
+    <s:String x:Key="SortNone">Без сортировки</s:String>
+    <s:String x:Key="SortPriceAsc">Цена: сначала дешевле</s:String>
+    <s:String x:Key="SortPriceDesc">Цена: сначала дороже</s:String>
+    <s:String x:Key="SortRatingDesc">Рейтинг: сначала выше</s:String>
+    <s:String x:Key="SortRatingAsc">Рейтинг: сначала ниже</s:String>
+    <s:String x:Key="SortExpDesc">Опыт: сначала больше</s:String>
+    <s:String x:Key="SortExpAsc">Опыт: сначала меньше</s:String>
+    <s:String x:Key="AdminCabinet">🛡️ Админ-кабинет</s:String>
+    <s:String x:Key="UndoTooltip">Отменить (Undo)</s:String>
+    <s:String x:Key="RedoTooltip">Повторить (Redo)</s:String>
+    <s:String x:Key="OnlineStatusOnline">🌐 online</s:String>
+    <s:String x:Key="OnlineStatusOffline">🌐 offline</s:String>
+    <s:String x:Key="YearsShort">лет</s:String>
+    <s:String x:Key="ExperienceShort">опыта</s:String>
+    <s:String x:Key="TutorStatusFormat">Статус анкеты: {0}</s:String>
+    <s:String x:Key="FoundFormat">Найдено: {0} репетиторов</s:String>
+    <s:String x:Key="LocationFormat">📍 {0}</s:String>
+    <s:String x:Key="TutorExperienceFormat">💼 Опыт: {0} лет</s:String>
+    <s:String x:Key="TutorRatingFormat">⭐ Рейтинг: {0}</s:String>
+    <s:String x:Key="TutorPriceFormat">💰 {0} BYN/час</s:String>
+    <s:String x:Key="TutorLessonsFormat">📚 Уроков: {0}</s:String>
+    <s:String x:Key="FavAdd">☆ В избранное</s:String>
+    <s:String x:Key="FavIn">★ В избранном</s:String>
+
+    <s:String x:Key="ClientAuthTitle">Вход / Регистрация</s:String>
+    <s:String x:Key="LoginTab">Войти</s:String>
+    <s:String x:Key="RegisterTab">Регистрация</s:String>
+    <s:String x:Key="BackButton">← Назад</s:String>
+    <s:String x:Key="RegisterSubmit">Зарегистрироваться</s:String>
+    <s:String x:Key="NameLabel">Имя:</s:String>
+    <s:String x:Key="EmailLabel">Email:</s:String>
+
+    <s:String x:Key="TutorScheduleTitle">Расписание репетитора</s:String>
+    <s:String x:Key="TutorScheduleHeader">Составление расписания</s:String>
+    <s:String x:Key="TutorSchedulePickDate">Выберите дату</s:String>
+    <s:String x:Key="TutorScheduleAddSlotLabel">Добавить слот времени</s:String>
+    <s:String x:Key="TutorScheduleSlotListLabel">Доступные слоты</s:String>
+    <s:String x:Key="HourTooltip">Час</s:String>
+    <s:String x:Key="MinuteTooltip">Минуты</s:String>
+    <s:String x:Key="AddSlotButton">Добавить слот</s:String>
+    <s:String x:Key="DeleteSlotButton">Удалить слот</s:String>
+
+    <s:String x:Key="TutorDashboardTitle">Кабинет репетитора</s:String>
+    <s:String x:Key="TutorDashboardHeader">🎓 Кабинет репетитора</s:String>
+    <s:String x:Key="TutorTabProfile">Анкета</s:String>
+    <s:String x:Key="TutorTabSchedule">Расписание</s:String>
+    <s:String x:Key="TutorTabBookings">Записи/ученики</s:String>
+    <s:String x:Key="TutorTabStats">История занятий/выплат</s:String>
+    <s:String x:Key="CreateProfileButton">Создать анкету</s:String>
+    <s:String x:Key="EditProfileButton">Редактировать анкету</s:String>
+    <s:String x:Key="OpenScheduleButton">Открыть управление расписанием</s:String>
+    <s:String x:Key="OpenStudentsButton">Показать записанных учеников</s:String>
+    <s:String x:Key="OnlineCheckbox">Онлайн</s:String>
+
+    <s:String x:Key="WithdrawButton">Вывести</s:String>
+    <s:String x:Key="WithdrawTitle">Вывод средств</s:String>
+    <s:String x:Key="WithdrawAmountLabel">Сумма (BYN):</s:String>
+    <s:String x:Key="WithdrawConfirm">Подтвердить</s:String>
+
+    <s:String x:Key="ProfileTabProfile">Профиль</s:String>
+    <s:String x:Key="ProfileTabFavorites">Избранное</s:String>
+    <s:String x:Key="ProfileTabBookings">Записи</s:String>
+    <s:String x:Key="ProfileTabBalance">Баланс</s:String>
+    <s:String x:Key="ThemeDark">🌙 Dark</s:String>
+    <s:String x:Key="ThemeLight">☀️ Light</s:String>
+    <s:String x:Key="ThemePink">🌸 Pink</s:String>
+    <s:String x:Key="BalanceCurrent">Текущий баланс</s:String>
+    <s:String x:Key="TopUpTooltip">Сумма пополнения</s:String>
+    <s:String x:Key="TopUpButton">Пополнить</s:String>
+
+    <s:String x:Key="EnrollWindowTitle">Запись на занятие</s:String>
+    <s:String x:Key="EnrollChooseTime">Выберите свободное время</s:String>
+
+    <s:String x:Key="TutorBookingsTitle">Мои записи</s:String>
+    <s:String x:Key="TutorBookingsHeader">Ученики, записанные на занятия</s:String>
+    <s:String x:Key="ColClient">Клиент</s:String>
+    <s:String x:Key="ColDateTime">Дата и время</s:String>
+
+    <s:String x:Key="AdminDashboardTitle">Админ-кабинет</s:String>
+    <s:String x:Key="AdminTabApproved">Подтверждённые репетиторы</s:String>
+    <s:String x:Key="AdminTabModeration">Модерация</s:String>
+    <s:String x:Key="AdminTabDbTables">Таблицы</s:String>
+    <s:String x:Key="AdminModerationQueue">Очередь на модерацию</s:String>
+    <s:String x:Key="AdminRequestDetails">Детали заявки</s:String>
+    <s:String x:Key="AdminTutorChanges">Что поменял репетитор:</s:String>
+    <s:String x:Key="AdminProfilePhoto">Фото профиля:</s:String>
+    <s:String x:Key="AdminDocument">Документ:</s:String>
+    <s:String x:Key="AdminApprove">Одобрить</s:String>
+    <s:String x:Key="AdminReject">Отклонить</s:String>
+    <s:String x:Key="AdminTableLabel">Таблица:</s:String>
+    <s:String x:Key="AdminLoad">Загрузить</s:String>
+    <s:String x:Key="AdminSaveCrud">Сохранить изменения</s:String>
+    <s:String x:Key="AdminCityLabel">Город:</s:String>
+    <s:String x:Key="AdminProcAsync">Фильтр по городу</s:String>
+
+    <s:String x:Key="LoginWindowTitle">Вход</s:String>
+    <s:String x:Key="LoginSlogan1">Твой лучший репетитор —</s:String>
+    <s:String x:Key="LoginSlogan2">в паре кликов.</s:String>
+    <s:String x:Key="LoginFeature1">Сотни проверенных репетиторов</s:String>
+    <s:String x:Key="LoginFeature2">Удобное расписание занятий</s:String>
+    <s:String x:Key="LoginFeature3">Онлайн и офлайн форматы</s:String>
+
+    <s:String x:Key="TodayLabel">(сегодня)</s:String>
+    <s:String x:Key="ReviewDelete">Удалить</s:String>
+    <s:String x:Key="ReviewBlock">Блок</s:String>
+    <s:String x:Key="LeaveReview">Оставить отзыв</s:String>
+    <s:String x:Key="RatingLabel">Оценка:</s:String>
+    <s:String x:Key="SendButton">Отправить</s:String>
+    <s:String x:Key="CancelBookingButton">Отменить запись</s:String>
+    <s:String x:Key="TutorProfileCardHint">Публичная карточка репетитора</s:String>
+    <s:String x:Key="NextSlotsHint">Ближайшие слоты (дата, время и статус)</s:String>
+    <s:String x:Key="RecentBookingsHint">Последние записи учеников</s:String>
+    <s:String x:Key="OpenAllBookingsButton">Открыть полный список записей</s:String>
+    <s:String x:Key="HoldByClientsTitle">Удержания по клиентам</s:String>
+    <s:String x:Key="AdminTabStats">Статистика</s:String>
+    <s:String x:Key="AdminTopTutors">Топ репетиторов</s:String>
+    <s:String x:Key="AdminTopSubjects">Топ предметов</s:String>
+    <s:String x:Key="AdminNewApplication">новая анкета</s:String>
+    <s:String x:Key="AdminModerationListItem">{0} • {1}</s:String>
+    <s:String x:Key="AdminTutorEmail">Email репетитора: {0}</s:String>
+    <s:String x:Key="AdminNoApprovedYet">Подтверждённых анкет пока нет.</s:String>
+    <s:String x:Key="AdminApprovedCount">Подтверждено: {0}</s:String>
+    <s:String x:Key="AdminMeta">Подтверждённых: {0} • На модерации: {1}</s:String>
+    <s:String x:Key="AdminStatsMeta">Репетиторов: {0} • Записей: {1}</s:String>
+    <s:String x:Key="AdminNoTutorStats">Недостаточно данных по репетиторам.</s:String>
+    <s:String x:Key="AdminNoSubjectStats">Нет статистики по предметам.</s:String>
+    <s:String x:Key="AdminTutorStatsItem">{0} • {1} занятий • {2} BYN</s:String>
+    <s:String x:Key="AdminSubjectStatsItem">{0} • репетиторов: {1} • записей: {2}</s:String>
+    <s:String x:Key="AdminApprovedListItem">{0} • {1} • {2} BYN/ч</s:String>
+
+    <s:String x:Key="StatusPending">На модерации</s:String>
+    <s:String x:Key="StatusApproved">Опубликована</s:String>
+    <s:String x:Key="StatusRejected">Отклонена</s:String>
+    <s:String x:Key="StatusNoProfile">Нет анкеты</s:String>
+
+    <s:String x:Key="LessonFormatBoth">онлайн и офлайн</s:String>
+    <s:String x:Key="LessonFormatOnline">онлайн</s:String>
+    <s:String x:Key="LessonFormatOffline">офлайн</s:String>
+    <s:String x:Key="LessonFormatUnknown">не указан</s:String>
+    <s:String x:Key="LessonFormatLabel">Формат: {0}</s:String>
+
+    <s:String x:Key="TutorRatingLabel">Рейтинг</s:String>
+    <s:String x:Key="TutorCityLabel">Город</s:String>
+    <s:String x:Key="TutorExperienceLabel">Опыт</s:String>
+    <s:String x:Key="TutorPriceLabel">Цена</s:String>
+    <s:String x:Key="TutorFormatLabel">Формат</s:String>
+    <s:String x:Key="TutorSubjectsLabel">Предметы</s:String>
+    <s:String x:Key="TutorAboutLabel">О себе</s:String>
+    <s:String x:Key="TutorTabChat">Чат</s:String>
+    <s:String x:Key="TutorChatStudent">Ученик:</s:String>
+    <s:String x:Key="ChatSend">Отправить</s:String>
+    <s:String x:Key="ChatTitle">Чат</s:String>
+    <s:String x:Key="ChatWithTutor">Чат с преподавателем {0}</s:String>
+    <s:String x:Key="ChatWithTutorEmail">Чат с преподавателем ({0})</s:String>
+    <s:String x:Key="ChatWithStudent">Чат с учеником ({0})</s:String>
+    <s:String x:Key="ChatNoMessages">Сообщений пока нет.</s:String>
+    <s:String x:Key="ProfileListEmpty">Список пуст</s:String>
+    <s:String x:Key="OpenChatButton">Открыть чат</s:String>
+    <s:String x:Key="YearsExperience">{0} лет</s:String>
+    <s:String x:Key="PricePerHour">{0} BYN/час</s:String>
+</ResourceDictionary>

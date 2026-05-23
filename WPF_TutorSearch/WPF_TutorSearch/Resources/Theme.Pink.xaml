@@ -1,0 +1,18 @@
+<ResourceDictionary xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+                    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+    <SolidColorBrush x:Key="PrimaryBg" Color="#FFF0F6"/>
+    <SolidColorBrush x:Key="SecondaryBg" Color="#FFDCE8"/>
+    <SolidColorBrush x:Key="AccentBg" Color="#E986B5"/>
+    <SolidColorBrush x:Key="AccentBlue" Color="#CC5F96"/>
+    <SolidColorBrush x:Key="AccentGreen" Color="#49B48E"/>
+    <SolidColorBrush x:Key="AccentRed" Color="#DB5C78"/>
+    <SolidColorBrush x:Key="TextPrimary" Color="#3A1C31"/>
+    <SolidColorBrush x:Key="TextSecondary" Color="#8A5E79"/>
+    <SolidColorBrush x:Key="CardBg" Color="#FFFFFF"/>
+    <SolidColorBrush x:Key="PanelBg" Color="#FFE6F2"/>
+    <SolidColorBrush x:Key="CheckBoxBorder" Color="#E986B5"/>
+    <SolidColorBrush x:Key="CheckBoxBg" Color="#FFE6F2"/>
+    <SolidColorBrush x:Key="CardBorder" Color="#F0C0D8"/>
+    <SolidColorBrush x:Key="InputBorder" Color="#E0A8C8"/>
+    <SolidColorBrush x:Key="RatingInactive" Color="#E0A8C8"/>
+</ResourceDictionary>

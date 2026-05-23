@@ -1,0 +1,100 @@
+<Window x:Class="WPF_TutorSearch.Views.AddTutorWindow" Icon="/Assets/icon.ico"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:controls="clr-namespace:WPF_TutorSearch.Controls"
+        Title="{DynamicResource AddTitle}" Height="780" Width="500"
+        WindowStartupLocation="CenterScreen"
+        MinHeight="700" MinWidth="460"
+        ResizeMode="CanResize"
+        Background="{DynamicResource PrimaryBg}">
+
+    <ScrollViewer>
+        <StackPanel Margin="25">
+
+            <TextBlock Text="{DynamicResource AddTitle}" FontSize="20" FontWeight="Bold"
+                       Foreground="{DynamicResource TextPrimary}" Margin="0,0,0,20"/>
+
+            <TextBlock Text="{DynamicResource FullName}" Foreground="{DynamicResource TextSecondary}"/>
+            <TextBox x:Name="txtFullName" Margin="0,3,0,12"
+                     Background="{DynamicResource CardBg}" Foreground="{DynamicResource TextPrimary}"
+                     BorderBrush="{DynamicResource AccentBg}" Padding="8,5"/>
+
+            <TextBlock Text="{DynamicResource ShortName}" Foreground="{DynamicResource TextSecondary}"/>
+            <TextBox x:Name="txtShortName" Margin="0,3,0,12"
+                     Background="{DynamicResource CardBg}" Foreground="{DynamicResource TextPrimary}"
+                     BorderBrush="{DynamicResource AccentBg}" Padding="8,5"/>
+
+            <TextBlock Text="{DynamicResource Description}" Foreground="{DynamicResource TextSecondary}"/>
+            <TextBox x:Name="txtDescription" Height="70" Margin="0,3,0,12"
+                     TextWrapping="Wrap" AcceptsReturn="True"
+                     Background="{DynamicResource CardBg}" Foreground="{DynamicResource TextPrimary}"
+                     BorderBrush="{DynamicResource AccentBg}" Padding="8,5"/>
+
+            <TextBlock Text="{DynamicResource Subjects}" Foreground="{DynamicResource TextSecondary}"/>
+            <Border Background="{DynamicResource CardBg}" BorderBrush="{DynamicResource AccentBg}"
+                    BorderThickness="1" CornerRadius="4" Margin="0,3,0,12" Padding="8,5">
+                <StackPanel>
+                    <CheckBox x:Name="chkMath" Content="{DynamicResource Math}"
+                              Foreground="{DynamicResource TextPrimary}" Margin="0,3"/>
+                    <CheckBox x:Name="chkEnglish" Content="{DynamicResource English}"
+                              Foreground="{DynamicResource TextPrimary}" Margin="0,3"/>
+                    <CheckBox x:Name="chkPhysics" Content="{DynamicResource Physics}"
+                              Foreground="{DynamicResource TextPrimary}" Margin="0,3"/>
+                    <CheckBox x:Name="chkChemistry" Content="{DynamicResource Chemistry}"
+                              Foreground="{DynamicResource TextPrimary}" Margin="0,3"/>
+                    <CheckBox x:Name="chkRussian" Content="{DynamicResource Russian}"
+                              Foreground="{DynamicResource TextPrimary}" Margin="0,3"/>
+                    <CheckBox x:Name="chkGerman" Content="{DynamicResource German}"
+                              Foreground="{DynamicResource TextPrimary}" Margin="0,3"/>
+                </StackPanel>
+            </Border>
+
+            <TextBlock Text="{DynamicResource Price}" Foreground="{DynamicResource TextSecondary}"/>
+            <TextBox x:Name="txtPrice" Margin="0,3,0,12"
+                     Background="{DynamicResource CardBg}" Foreground="{DynamicResource TextPrimary}"
+                     BorderBrush="{DynamicResource AccentBg}" Padding="8,5"/>
+
+            <TextBlock Text="{DynamicResource City}" Foreground="{DynamicResource TextSecondary}"/>
+            <TextBox x:Name="txtCity" Margin="0,3,0,12"
+                     Background="{DynamicResource CardBg}" Foreground="{DynamicResource TextPrimary}"
+                     BorderBrush="{DynamicResource AccentBg}" Padding="8,5"/>
+
+            <TextBlock Text="{DynamicResource Experience}" Foreground="{DynamicResource TextSecondary}"/>
+            <TextBox x:Name="txtExperience" Margin="0,3,0,12"
+                     Background="{DynamicResource CardBg}" Foreground="{DynamicResource TextPrimary}"
+                     BorderBrush="{DynamicResource AccentBg}" Padding="8,5"/>
+
+            <StackPanel Margin="0,0,0,15">
+                <CheckBox x:Name="chkOnline" Content="{DynamicResource Online}" Margin="0,0,0,6"
+                          Style="{StaticResource StarCheckBox}"/>
+                <CheckBox x:Name="chkOffline" Content="{DynamicResource Offline}"
+                          Style="{StaticResource StarCheckBox}"/>
+            </StackPanel>
+
+            <TextBlock Text="{DynamicResource Photo}" Foreground="{DynamicResource TextSecondary}"/>
+            <StackPanel Orientation="Horizontal" Margin="0,3,0,15">
+                <TextBox x:Name="txtPhotoPath" Width="240" IsReadOnly="True"
+                         Background="{DynamicResource CardBg}" Foreground="{DynamicResource TextPrimary}"
+                         BorderBrush="{DynamicResource AccentBg}" Padding="8,5" Margin="0,0,8,0"/>
+                <Button Content="..." Width="40" Click="ChoosePhoto_Click"
+                        Background="{DynamicResource AccentBg}" Foreground="{DynamicResource TextPrimary}" BorderThickness="0"/>
+            </StackPanel>
+            <Border Background="{DynamicResource PanelBg}" BorderBrush="{DynamicResource AccentBg}"
+                    BorderThickness="1" CornerRadius="8" Padding="8" Margin="0,0,0,15"
+                    HorizontalAlignment="Stretch">
+                <Image x:Name="previewImage" MaxHeight="220" HorizontalAlignment="Center"
+                       Stretch="Uniform"/>
+            </Border>
+
+            <StackPanel Orientation="Horizontal" HorizontalAlignment="Right">
+                <Button Content="{DynamicResource SaveButton}" Width="110" Height="38"
+                        Margin="0,0,10,0" Click="SaveButton_Click"
+                        Background="{DynamicResource AccentGreen}" Foreground="White"/>
+                <Button Content="{DynamicResource CancelButton}" Width="110" Height="38"
+                        Click="CancelButton_Click"
+                        Background="{DynamicResource AccentRed}" Foreground="White"/>
+            </StackPanel>
+
+        </StackPanel>
+    </ScrollViewer>
+</Window>

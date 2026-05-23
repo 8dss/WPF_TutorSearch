@@ -1,0 +1,27 @@
+<Window x:Class="WPF_TutorSearch.Views.EnrollSlotWindow" Icon="/Assets/icon.ico"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="{DynamicResource EnrollWindowTitle}" Height="400" Width="420"
+        WindowStartupLocation="CenterScreen" ResizeMode="NoResize"
+        Background="{DynamicResource PrimaryBg}">
+    <Grid Margin="20">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="*"/>
+            <RowDefinition Height="Auto"/>
+        </Grid.RowDefinitions>
+
+        <TextBlock Text="{DynamicResource EnrollChooseTime}" FontSize="18" FontWeight="Bold"
+                   Foreground="{DynamicResource TextPrimary}" Margin="0,0,0,12"/>
+
+        <ListBox x:Name="lstSlots" Grid.Row="1" DisplayMemberPath="StartTime"
+                 Background="{DynamicResource CardBg}" Foreground="{DynamicResource TextPrimary}"/>
+
+        <StackPanel Grid.Row="2" Orientation="Horizontal" HorizontalAlignment="Right" Margin="0,12,0,0">
+            <Button Content="{DynamicResource EnrollButton}" Width="120" Height="34" Margin="0,0,8,0"
+                    Background="{DynamicResource AccentGreen}" Foreground="White" Click="Book_Click"/>
+            <Button Content="{DynamicResource CancelButton}" Width="120" Height="34"
+                    Background="{DynamicResource AccentRed}" Foreground="White" Click="Cancel_Click"/>
+        </StackPanel>
+    </Grid>
+</Window>

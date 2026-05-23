@@ -1,0 +1,233 @@
+<Window x:Class="WPF_TutorSearch.Views.LoginWindow" Icon="/Assets/icon.ico"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="{DynamicResource LoginWindowTitle}"
+        Height="620" Width="1000"
+        WindowStartupLocation="CenterScreen"
+        ResizeMode="NoResize"
+        Background="{DynamicResource PrimaryBg}">
+
+    <Window.Resources>
+        <DropShadowEffect x:Key="BtnShadow" Color="#1A3A6B" BlurRadius="14" ShadowDepth="3" Opacity="0.18" Direction="270"/>
+        <DropShadowEffect x:Key="InputShadow" Color="#1A3A6B" BlurRadius="8" ShadowDepth="1" Opacity="0.07" Direction="270"/>
+
+        <Style x:Key="BigBtn" TargetType="Button">
+            <Setter Property="Height" Value="52"/>
+            <Setter Property="BorderThickness" Value="0"/>
+            <Setter Property="Cursor" Value="Hand"/>
+            <Setter Property="FontSize" Value="14"/>
+            <Setter Property="FontWeight" Value="SemiBold"/>
+            <Setter Property="Effect" Value="{StaticResource BtnShadow}"/>
+            <Setter Property="Template">
+                <Setter.Value>
+                    <ControlTemplate TargetType="Button">
+                        <Border Background="{TemplateBinding Background}"
+                                CornerRadius="12" Padding="20,0">
+                            <ContentPresenter HorizontalAlignment="Center" VerticalAlignment="Center"/>
+                        </Border>
+                        <ControlTemplate.Triggers>
+                            <Trigger Property="IsMouseOver" Value="True">
+                                <Setter Property="Opacity" Value="0.88"/>
+                            </Trigger>
+                            <Trigger Property="IsPressed" Value="True">
+                                <Setter Property="Opacity" Value="0.72"/>
+                            </Trigger>
+                        </ControlTemplate.Triggers>
+                    </ControlTemplate>
+                </Setter.Value>
+            </Setter>
+        </Style>
+
+        <Style x:Key="StyledInput" TargetType="Border">
+            <Setter Property="Background" Value="{DynamicResource CardBg}"/>
+            <Setter Property="CornerRadius" Value="10"/>
+            <Setter Property="BorderBrush" Value="{DynamicResource InputBorder}"/>
+            <Setter Property="BorderThickness" Value="1.5"/>
+            <Setter Property="Effect" Value="{StaticResource InputShadow}"/>
+        </Style>
+    </Window.Resources>
+
+    <Grid>
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition Width="400"/>
+            <ColumnDefinition Width="*"/>
+        </Grid.ColumnDefinitions>
+
+        <Grid Grid.Column="0">
+            <Border>
+                <Border.Background>
+                    <LinearGradientBrush StartPoint="0,0" EndPoint="1,1">
+                        <GradientStop Color="#1A3A6B" Offset="0"/>
+                        <GradientStop Color="#2563C4" Offset="0.5"/>
+                        <GradientStop Color="#3A7BF7" Offset="1"/>
+                    </LinearGradientBrush>
+                </Border.Background>
+            </Border>
+
+            <Ellipse Width="320" Height="320" HorizontalAlignment="Left" VerticalAlignment="Top"
+                     Margin="-80,-80,0,0" Opacity="0.07">
+                <Ellipse.Fill>
+                    <SolidColorBrush Color="White"/>
+                </Ellipse.Fill>
+            </Ellipse>
+            <Ellipse Width="220" Height="220" HorizontalAlignment="Right" VerticalAlignment="Bottom"
+                     Margin="0,0,-60,-60" Opacity="0.06">
+                <Ellipse.Fill>
+                    <SolidColorBrush Color="White"/>
+                </Ellipse.Fill>
+            </Ellipse>
+            <Ellipse Width="120" Height="120" HorizontalAlignment="Right" VerticalAlignment="Top"
+                     Margin="0,60,-30,0" Opacity="0.08">
+                <Ellipse.Fill>
+                    <SolidColorBrush Color="White"/>
+                </Ellipse.Fill>
+            </Ellipse>
+
+            <StackPanel VerticalAlignment="Center" Margin="48,0,40,0">
+                <Border Width="70" Height="70" CornerRadius="18" HorizontalAlignment="Left"
+                        Margin="0,0,0,28">
+                    <Border.Background>
+                        <SolidColorBrush Color="#FFFFFF" Opacity="0.15"/>
+                    </Border.Background>
+                    <Border.Effect>
+                        <DropShadowEffect Color="#000000" BlurRadius="20" ShadowDepth="0" Opacity="0.20"/>
+                    </Border.Effect>
+                    <TextBlock Text="🎓" FontSize="36"
+                               HorizontalAlignment="Center" VerticalAlignment="Center"/>
+                </Border>
+
+                <TextBlock Text="TutorSearch" FontSize="36" FontWeight="Bold"
+                           Foreground="White" Margin="0,0,0,12"/>
+
+                <TextBlock FontSize="16" Foreground="White" Opacity="0.85"
+                           TextWrapping="Wrap" LineHeight="24" Margin="0,0,0,40">
+                    <Run Text="{DynamicResource LoginSlogan1}"/>
+                    <LineBreak/>
+                    <Run Text="{DynamicResource LoginSlogan2}"/>
+                </TextBlock>
+
+                <StackPanel Margin="0,0,0,0">
+                    <StackPanel Orientation="Horizontal" Margin="0,0,0,14">
+                        <Border Width="28" Height="28" CornerRadius="8" Margin="0,0,12,0">
+                            <Border.Background>
+                                <SolidColorBrush Color="#FFFFFF" Opacity="0.15"/>
+                            </Border.Background>
+                            <TextBlock Text="✓" Foreground="White" FontWeight="Bold"
+                                       HorizontalAlignment="Center" VerticalAlignment="Center" FontSize="13"/>
+                        </Border>
+                        <TextBlock Text="{DynamicResource LoginFeature1}" Foreground="White"
+                                   Opacity="0.85" VerticalAlignment="Center" FontSize="13"/>
+                    </StackPanel>
+                    <StackPanel Orientation="Horizontal" Margin="0,0,0,14">
+                        <Border Width="28" Height="28" CornerRadius="8" Margin="0,0,12,0">
+                            <Border.Background>
+                                <SolidColorBrush Color="#FFFFFF" Opacity="0.15"/>
+                            </Border.Background>
+                            <TextBlock Text="✓" Foreground="White" FontWeight="Bold"
+                                       HorizontalAlignment="Center" VerticalAlignment="Center" FontSize="13"/>
+                        </Border>
+                        <TextBlock Text="{DynamicResource LoginFeature2}" Foreground="White"
+                                   Opacity="0.85" VerticalAlignment="Center" FontSize="13"/>
+                    </StackPanel>
+                    <StackPanel Orientation="Horizontal">
+                        <Border Width="28" Height="28" CornerRadius="8" Margin="0,0,12,0">
+                            <Border.Background>
+                                <SolidColorBrush Color="#FFFFFF" Opacity="0.15"/>
+                            </Border.Background>
+                            <TextBlock Text="✓" Foreground="White" FontWeight="Bold"
+                                       HorizontalAlignment="Center" VerticalAlignment="Center" FontSize="13"/>
+                        </Border>
+                        <TextBlock Text="{DynamicResource LoginFeature3}" Foreground="White"
+                                   Opacity="0.85" VerticalAlignment="Center" FontSize="13"/>
+                    </StackPanel>
+                </StackPanel>
+            </StackPanel>
+        </Grid>
+
+        <Grid Grid.Column="1" Background="{DynamicResource PrimaryBg}">
+
+            <Button x:Name="btnLang" Content="{DynamicResource LangButton}"
+                    Width="42" Height="32"
+                    HorizontalAlignment="Right" VerticalAlignment="Top"
+                    Margin="0,16,20,0"
+                    Click="btnLang_Click"
+                    BorderThickness="0" Cursor="Hand">
+                <Button.Template>
+                    <ControlTemplate TargetType="Button">
+                        <Border Background="{DynamicResource CardBg}"
+                                BorderBrush="{DynamicResource CardBorder}"
+                                BorderThickness="1" CornerRadius="8" Padding="8,4">
+                            <ContentPresenter HorizontalAlignment="Center" VerticalAlignment="Center"/>
+                        </Border>
+                        <ControlTemplate.Triggers>
+                            <Trigger Property="IsMouseOver" Value="True">
+                                <Setter Property="Opacity" Value="0.8"/>
+                            </Trigger>
+                        </ControlTemplate.Triggers>
+                    </ControlTemplate>
+                </Button.Template>
+            </Button>
+
+            <StackPanel VerticalAlignment="Center" Margin="52,0,52,0">
+
+                <TextBlock Text="{DynamicResource ChooseRole}"
+                           FontSize="13" Foreground="{DynamicResource TextSecondary}"
+                           HorizontalAlignment="Center" Margin="0,0,0,32"/>
+
+                <Button Height="52" Margin="0,0,0,12" Click="ClientButton_Click"
+                        Background="{DynamicResource AccentBlue}"
+                        Style="{StaticResource BigBtn}">
+                    <StackPanel Orientation="Horizontal">
+                        <TextBlock Text="👤" FontSize="16" Foreground="White" Margin="0,0,10,0" VerticalAlignment="Center"/>
+                        <TextBlock Text="{DynamicResource ClientBtn}" FontSize="14" Foreground="White" FontWeight="SemiBold" VerticalAlignment="Center"/>
+                    </StackPanel>
+                </Button>
+
+                <Button Height="52" Margin="0,0,0,24" Click="TutorButton_Click"
+                        Background="#5B21B6"
+                        Style="{StaticResource BigBtn}">
+                    <StackPanel Orientation="Horizontal">
+                        <TextBlock Text="🎓" FontSize="16" Foreground="White" Margin="0,0,10,0" VerticalAlignment="Center"/>
+                        <TextBlock Text="{DynamicResource TutorBtn}" FontSize="14" Foreground="White" FontWeight="SemiBold" VerticalAlignment="Center"/>
+                    </StackPanel>
+                </Button>
+
+                <Grid Margin="0,0,0,20">
+                    <Grid.ColumnDefinitions>
+                        <ColumnDefinition Width="*"/>
+                        <ColumnDefinition Width="Auto"/>
+                        <ColumnDefinition Width="*"/>
+                    </Grid.ColumnDefinitions>
+                    <Border Grid.Column="0" Height="1" Background="{DynamicResource CardBorder}" VerticalAlignment="Center"/>
+                    <TextBlock Grid.Column="1" Text="{DynamicResource Or}"
+                               Foreground="{DynamicResource TextSecondary}" FontSize="12"
+                               Margin="12,0" VerticalAlignment="Center"/>
+                    <Border Grid.Column="2" Height="1" Background="{DynamicResource CardBorder}" VerticalAlignment="Center"/>
+                </Grid>
+
+                <TextBlock Text="{DynamicResource AdminPassword}"
+                           Foreground="{DynamicResource TextSecondary}"
+                           FontSize="12" FontWeight="SemiBold" Margin="0,0,0,8"/>
+
+                <Border Style="{StaticResource StyledInput}" Margin="0,0,0,16" Height="44">
+                    <PasswordBox x:Name="txtPassword"
+                                 Background="Transparent"
+                                 Foreground="{DynamicResource TextPrimary}"
+                                 BorderThickness="0"
+                                 Padding="12,0"
+                                 VerticalContentAlignment="Center"
+                                 FontSize="14"/>
+                </Border>
+
+                <Button Height="52" Click="AdminButton_Click"
+                        Background="{DynamicResource AccentRed}"
+                        Style="{StaticResource BigBtn}">
+                    <StackPanel Orientation="Horizontal">
+                        <TextBlock Text="🔐" FontSize="16" Foreground="White" Margin="0,0,10,0" VerticalAlignment="Center"/>
+                        <TextBlock Text="{DynamicResource AdminBtn}" FontSize="14" Foreground="White" FontWeight="SemiBold" VerticalAlignment="Center"/>
+                    </StackPanel>
+                </Button>
+            </StackPanel>
+        </Grid>
+    </Grid>
+</Window>
